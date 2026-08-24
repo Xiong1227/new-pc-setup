@@ -1,0 +1,21 @@
+# 安装包体积大，不适合进 Git；目录结构与 README 保留，安装包本地自备
+*.exe
+*.msi
+*.msix
+*.dmg
+*.pkg
+*.AppImage
+*.zip
+*.7z
+*.rar
+*.iso
+!**/README.md
+
+# 系统与编辑器杂项
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+*.log
+.vscode/
+.idea/
